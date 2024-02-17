@@ -49,6 +49,8 @@ pytest .
 и в выпадающем списке кликаем на «Allure Report». </br> В поле «Path» проверяем, чтобы путь указывал на правильную директорию в проекте. 
 Жмём «Сохранить»
 
+![step5](https://github.com/MDN78/qa_guru_python_10_10/blob/jenkins-high-level-step-objects/pictures/img_4.png)
+
 Скорее всего Allure не будет показывать отчеты неавторизованным пользователям. 
 Чтобы исправить, переходим в настройки, во вкладку «General» и выбираем пункт «Enable project-based security». 
 В открывшемся меню проставляем галочку на пункте «Read» для анонимных пользователей. Жмем «Сохранить».
@@ -90,6 +92,8 @@ attach.add_logs(browser)
 ## Selenoid
 
 Для добавления Selenoid в проект переходим во вкладку «Capabilities», выбираем Python и копируем код с страницы
+
+![step](https://github.com/MDN78/qa_guru_python_10_10/blob/jenkins-high-level-step-objects/pictures/img_5.png)
 
 Далее код необходимо модернизировать:
 
