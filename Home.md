@@ -12,7 +12,8 @@
 ### Создаем задачу
 
 Для создания новой задачи необходимо указать её название и выбрать параметр «Создать задачу со свободной конфигурацией». Нажимаем «OK».
-[step1](https://github.com/MDN78/qa_guru_python_10_10/blob/jenkins-high-level-step-objects/pictures/img.png)
+
+![step1](https://github.com/MDN78/qa_guru_python_10_10/blob/jenkins-high-level-step-objects/pictures/img.png)
 
 Далее переходим во вкладку «Управление исходным кодом», выбираем «Git» и в поле вода вставляем ссылку на репозиторий. Нажимаем «Сохранить».
 
