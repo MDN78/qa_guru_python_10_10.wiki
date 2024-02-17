@@ -1,13 +1,5 @@
 #Jenkins + Selenoid
 
-Ссылка на ресурс школы
-
-[сайт jenkins](https://www.jenkins.io/)
-
-[репозиторий jenkins](https://jenkins.autotests.cloud/)
-
-[selenoid](https://selenoid.autotests.cloud/#/)
-
 ## Шаги
 ### Создаем задачу
 
