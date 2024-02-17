@@ -24,10 +24,12 @@
 В нашем случае мы запускаем тесты на Python, поэтому переходим в настройки задачи, ставим галочку в поле «Ограничить лейблы сборщиков, которые могут исполнять данную задачу»
 и в поле «Label Expression» вводим python. Нажимаем «Сохранить».
 
-![step3](https://github.com/MDN78/qa_guru_python_10_10/blob/jenkins-high-level-step-objects/pictures/img_3.png)
+![step3](https://github.com/MDN78/qa_guru_python_10_10/blob/jenkins-high-level-step-objects/pictures/img_2.png)
 
 После этого необходимо добавить шаги сборки. Переходим во вкладку «Среда сборки». 
 В выпадающем списке «Добавить шаг сборки» кликаем на «Добавить команду shell».
+
+![step4](https://github.com/MDN78/qa_guru_python_10_10/blob/jenkins-high-level-step-objects/pictures/img_3.png)
 
 В появившемся поле вводим следующий скрипт:
 ```commandline
