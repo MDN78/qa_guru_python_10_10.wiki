@@ -152,4 +152,14 @@ def add_video(browser):
 attach.add_video(browser)
 ```
 
+### Добавляем параметры в запуск тестов
 
+Можем добавить параметр который будет выбираться из меню или как вариант - строчный - тогда надо будет вписывать при запуске теста какой параметр использовать
+
+указываются так же параметры по умолчанию
+
+![step7](https://github.com/MDN78/qa_guru_python_10_10/blob/jenkins-high-level-step-objects/pictures/img_6.png)
+
+Далее надо отразить параметры в строке запуска
+
+![step8](https://github.com/MDN78/qa_guru_python_10_10/blob/jenkins-high-level-step-objects/pictures/img_7.png)
