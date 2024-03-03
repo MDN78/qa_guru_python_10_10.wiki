@@ -52,7 +52,7 @@ pytest .
 необходимо сперва добавить некоторые утилиты в код тестов. 
 Для этого в директории `utils` в проекте создаем файл `attach.py` и пропишем в нём реализацию аттачментов:
 
-```
+```python
 import allure
 from allure_commons.types import AttachmentType
 
@@ -75,7 +75,7 @@ def add_html(browser):
 
 В коде тестов можно вызывать эти функции для добавления необходимых аттачей. К примеру:
 
-```commandline
+```python
 attach.add_html(browser)
 attach.add_screenshot(browser)
 attach.add_logs(browser)
@@ -89,7 +89,7 @@ attach.add_logs(browser)
 
 Далее код необходимо модернизировать:
 
-```commandline
+```python
 from selenium.webdriver.chrome.options import Options
 
 options = Options()
@@ -116,7 +116,7 @@ browser.config.driver = driver
 
 Для добавления видео заменим параметр enableVideo из кода выше на True:
 
-```commandline
+```python
 options = Options()
 selenoid_capabilities = {
     "browserName": "chrome",
@@ -137,7 +137,7 @@ browser.config.driver = driver
 
 Далее в файле attach.py добавим соответствующую функцию:
 
-```commandline
+```python
 # скринкаст
 def add_video(browser):
     video_url = "https://selenoid.autotests.cloud/video/" + browser.driver.session_id + ".mp4"
